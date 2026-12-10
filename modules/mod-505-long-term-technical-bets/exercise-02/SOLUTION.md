@@ -87,14 +87,18 @@ make this bet plausible:
 
 1. **Regulatory fragmentation of AI governance.** Multiple
    jurisdictions have enacted or are finalizing AI-specific
-   regulatory regimes (EU AI Act is the canonical reference;
-   other jurisdictions are iterating). These regimes often
-   include data-residency and auditing requirements that
-   affect where inference workloads can run.
-   <!-- needs-research: cite the specific EU AI Act article
-   or implementing regulation that addresses inference
-   infrastructure placement; include the official publication
-   reference. -->
+   regulatory regimes (the EU AI Act, Regulation (EU)
+   2024/1689, is the canonical reference; other jurisdictions
+   are iterating). The AI Act itself does not impose
+   inference-infrastructure placement rules; data-residency
+   constraints on inference workloads come primarily from
+   general data-protection law (notably GDPR, Regulation (EU)
+   2016/679, on cross-border transfers of personal data),
+   while the AI Act contributes auditing, logging, and data-
+   governance obligations for high-risk systems (e.g.,
+   Articles 10 and 12). The combination of the two is what
+   affects where inference workloads can run.
+   https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
 2. **Risk-framework adoption in regulated industries.** The
    NIST AI Risk Management Framework (AI RMF 1.0) is used as
    a reference by procurement and risk teams in regulated

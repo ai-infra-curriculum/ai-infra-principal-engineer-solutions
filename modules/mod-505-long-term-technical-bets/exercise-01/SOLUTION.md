@@ -83,10 +83,12 @@ submission needs **one** complete case study, not three.
   volume; the AWS business segment was not separately reported
   in Amazon's financials until 2015.
 
-<!-- needs-research: specific internal-cost or utilization
-metrics Amazon cited publicly in 2002–2006 to justify the
-platform investment; verify against Amazon's own archived
-statements rather than later retrospectives. -->
+Amazon did not publicly disclose specific internal-cost or
+utilization metrics during the 2002–2006 investment window;
+contemporaneous justification is available only at the level
+of the services mandate and the public launch announcements
+themselves. Metric-level claims from later retrospectives
+should be labeled as such.
 
 #### The trend (what the bet was *on*)
 
@@ -179,9 +181,15 @@ cites a specific contemporaneous critique (industry analyst
 report, competing-product launch, internal retrospective) and
 shows what evidence resolved it.
 
-<!-- needs-research: a specific industry-analyst or press
-critique of AWS during 2006–2010 that the author can cite by
-publication, date, and author; avoid paraphrased recollections. -->
+A concrete example is Oracle CEO Larry Ellison's remarks to
+financial analysts on 25 September 2008, in which he dismissed
+cloud computing as "complete gibberish" and asked "when is
+this idiocy going to stop" — a contemporaneous public
+rejection of the category AWS had bet on, reported at the
+time by the business and trade press (see e.g. InformationWeek,
+"Global CIO: Oracle's Larry Ellison Embraces Cloud Computing's
+'Idiocy'," and the Wikiquote entry collecting the dated
+quotations).
 
 #### Generalizable principle, and transfer to a reader's org
 
